@@ -1,0 +1,12 @@
+quantity,value
+observed_selected,23
+observed_same_sign_UKBB,19
+observed_replicated_FDR_UKBB,11
+null_mean_selected,0.079
+p_selected,0.000999001
+null_mean_replicated,0.017
+null95_replicated,0
+p_replicated,0.000999001
+null_mean_same,0.049
+p_same,0.000999001
+pct_perms_with_any_selected,3.9

@@ -1,0 +1,13 @@
+cohort,group,n,age_mean,age_sd,age_min,age_max,n_female,percent_female
+UKBB,Anhedonia + depressed mood (primary),4711,61.77,7.11,45.2,81.2,3028,64.3
+UKBB,Depressed mood without anhedonia,2171,63.28,7.33,46.6,81.9,1264,58.2
+UKBB,Anhedonia without depressed mood,133,62.06,7.13,49.3,79.6,78,58.6
+UKBB,Help-seeking without cardinal symptoms,1313,63.73,7.4,45.5,80.8,779,59.3
+UKBB,Control,14959,64.82,7.54,45.5,82.3,6746,45.1
+MDD cohort,MDD,262,32.92,11.08,15,65,162,61.8
+MDD cohort,Control,277,31.5,10.66,15,60,176,63.5
+HCP-YA,Lifetime MDE,76,28.07,3.74,22,36,42,55.3
+HCP-YA,No lifetime MDE,733,28.68,3.64,22,37,388,52.9
+HCP-YA,ASR T >= 70,23,27.74,3.71,22,36,9,39.1
+HCP-YA,ASR T < 65,774,28.7,3.64,22,37,416,53.7
+HCP-YA,All eligible participants,833,28.66,3.66,22,37,443,53.2

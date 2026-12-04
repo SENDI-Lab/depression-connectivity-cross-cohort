@@ -1,0 +1,12 @@
+# Never commit participant-level data, ID lists, or restricted datasets
+data/
+*.mat
+*.xlsx
+*.npy
+*_id*.csv
+*ID*.csv
+mdd_china_demo.csv
+mdd_china_sfnc.csv
+hcp_ya_covariates*.csv
+.DS_Store
+figures/_flow_combined.png
